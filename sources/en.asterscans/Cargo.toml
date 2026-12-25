@@ -1,11 +1,11 @@
 [package]
-name = "hijalascans"
+name = "asterscans"
 version = "0.1.0"
 edition = "2024"
 
 [dependencies]
 aidoku = { git = "https://github.com/Aidoku/aidoku-rs.git", version = "0.3.0" }
-iken = { path = "../../templates/iken" }
+mangathemesia = { path = "../../templates/mangathemesia" }
 
 [dev-dependencies]
 aidoku = { git = "https://github.com/Aidoku/aidoku-rs.git", features = ["test"] }
